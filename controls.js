@@ -1,5 +1,5 @@
 class Controls {
-  constructor() {
+  constructor(type) {
     this.forward = false;
     this.left = false;
     this.right = false;
@@ -8,18 +8,23 @@ class Controls {
     this.keyMap = {
       w: "forward",
       arrowup: "forward",
-
       s: "reverse",
       arrowdown: "reverse",
-
       a: "left",
       arrowleft: "left",
-
       d: "right",
       arrowright: "right",
     };
 
-    this.#addKeyboardListeners();
+    switch (type) {
+      case "KEYS":
+        this.#addKeyboardListeners();
+        break;
+      case "DUMMY":
+        this.forward = true;
+        break;
+    }
+
   }
 
   #addKeyboardListeners() {
