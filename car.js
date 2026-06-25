@@ -68,11 +68,11 @@ class Car {
 
     ctx.beginPath();
     ctx.rect(-this.width / 2, -this.height / 2, this.width, this.height);
-    ctx.fillStyle = "#EF1A2D";
+ctx.fillStyle = "#E74C3C";
     ctx.fill();
 
     ctx.restore();
-    
+
     this.sensor.draw(ctx);
   }
 }

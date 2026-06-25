@@ -1,10 +1,10 @@
 body {
   margin: 0;
-  background: darkgray;
+  background: #48a111;
   overflow: hidden;
   text-align: center;
 }
 
 #myCanvas {
-  background: lightgray;
+  background: #5d6d7e;
 }
