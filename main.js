@@ -11,7 +11,7 @@ const debug = new StatDebug(car);
 animate();
 
 function animate(time = 0) {
-  car.update();
+  car.update(road.borders);
   debug.update(time);
 
   canvas.height = window.innerHeight;

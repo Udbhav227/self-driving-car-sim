@@ -15,9 +15,9 @@ class Car {
     this.controls = new Controls();
   }
 
-  update() {
+  update(roadBorders) {
     this.#move();
-    this.sensor.update();
+    this.sensor.update(roadBorders);
   }
 
   #move() {
@@ -68,7 +68,7 @@ class Car {
 
     ctx.beginPath();
     ctx.rect(-this.width / 2, -this.height / 2, this.width, this.height);
-ctx.fillStyle = "#E74C3C";
+    ctx.fillStyle = "#E74C3C";
     ctx.fill();
 
     ctx.restore();
