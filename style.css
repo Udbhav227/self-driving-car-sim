@@ -1,10 +1,64 @@
 body {
   margin: 0;
-  background: #48a111;
+  background: lightslategrey;
   overflow: hidden;
   text-align: center;
 }
 
 #myCanvas {
   background: #5d6d7e;
+}
+
+#debug {
+  position: fixed;
+  top: 10px;
+  left: 10px;
+  z-index: 1000;
+
+  background: rgba(0, 0, 0, 0.5);
+  color: white;
+
+  padding: 16px;
+  border-radius: 8px;
+
+  font-family: monospace;
+  font-size: 14px;
+
+  user-select: none;
+}
+
+#debug h3 {
+  margin: 0 0 10px;
+}
+
+#keys {
+  margin-top: 12px;
+
+  display: grid;
+  grid-template-columns: 40px 40px 40px;
+  gap: 6px;
+  justify-content: center;
+}
+
+.key {
+  width: 40px;
+  height: 40px;
+
+  border: 2px solid white;
+
+  display: flex;
+  justify-content: center;
+  align-items: center;
+
+  transition: 0.1s;
+}
+
+.key.active {
+  background: yellow;
+  color: black;
+  font-weight: bold;
+}
+
+.debug-box {
+  text-align: left;
 }

@@ -7,12 +7,33 @@
     <title>Self-driving car</title>
   </head>
   <body>
+    <div id="debug">
+      <div class="debug-box">
+        <div>FPS: <span id="fps">0</span></div>
+        <div>X: <span id="x">0</span></div>
+        <div>Y: <span id="y">0</span></div>
+        <div>Speed: <span id="speed">0</span></div>
+        <div>Angle: <span id="angle">0</span></div>
+      </div>
+
+      <div id="keys">
+        <div></div>
+        <div id="key-w" class="key">W</div>
+        <div></div>
+
+        <div id="key-a" class="key">A</div>
+        <div id="key-s" class="key">S</div>
+        <div id="key-d" class="key">D</div>
+      </div>
+    </div>
+
     <canvas id="myCanvas"></canvas>
     <script src="sensor.js"></script>
     <script src="utils.js"></script>
     <script src="road.js"></script>
     <script src="controls.js"></script>
     <script src="car.js"></script>
+    <script src="statdebug.js"></script>
     <script src="main.js"></script>
   </body>
 </html>
