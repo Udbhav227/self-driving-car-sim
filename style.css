@@ -1,8 +1,16 @@
 body {
   margin: 0;
-  background: lightslategrey;
+  background: darkseagreen;
   overflow: hidden;
   text-align: center;
+}
+
+#networkCanvas {
+  background: black;
+}
+
+#carCanvas {
+  background: lightgray;
 }
 
 #myCanvas {
